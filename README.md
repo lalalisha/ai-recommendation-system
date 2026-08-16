@@ -1,4 +1,4 @@
-# 🎯 AI Recommendation System
+#  AI Recommendation System
 
 A simple content-based recommendation system built with pure Python. Takes user interests as input and recommends movies, books, music, or games based on tag matching and scoring.
 
